@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories Purin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <style>
+        .top-banner {
+            height: 80vh; /* Adjust the height as you like */
+            background-image: url(Image/purinnn\ bg.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .text-box{
+            width: 50%;
+            margin-left: 132px;
+        }
+        .text-box h1{
+            text-transform: uppercase;
+            color: rgb(87, 64, 54);
+            font-size: 95px;
+            font-family: fantasy;
+        }
+        .text-box a {
+            display: inline-block;
+            background-color: rgb(87, 64, 54);
+            color: rgb(255, 255, 255);
+            font-size: 16px;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: transform 0.4s ease;
+        }
+        .text-box a:hover {
+            transform: scale(1.05);
+        }
+        .container-fluid{
+            height: 250px;
+        }
+        .circle {
+            margin: auto;
+            border-radius: 50%;
+            width: 107px;
+            height: 107px;
+            background-color: rgb(255, 255, 255);
+            border: 1px solid rgb(87, 64, 54);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .circle:hover {
+            transform: scale(1.08);
+            box-shadow: 0 5px 15px rgba(87, 64, 54, 0.2);
+        }
+        .circle img{
+            width: 99px; height: 99px;
+            border-radius: 50%;
+        }
+        .card img{
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+        span{
+            font-size: 12px;
+            color: rgb(87, 64, 54);
+            border-top-left-radius: 12px;
+            background-color: rgb(255, 245, 140);
+        }
+        h2{
+            color: rgb(87, 64, 54);
+            text-align: center;
+        }
+        .d-flex a{
+            font-size: 14px;
+            line-height: 3px;
+            color: rgb(87, 64, 54);
+            text-decoration: none;
+        }
+        h6{
+            color: rgb(241, 205, 0);
+            font-size: 14px;
+            font-weight: 600;
+        }
+        p{
+            color: rgb(87, 64, 54);
+            font-size: 14px;
+        }
+        .list-group-item{
+            border: 1px solid rgb(87, 64, 54);
+        }
+        h5{
+            color: rgb(87, 64, 54);
+        }
+        /* TABLET */
+@media (max-width: 991px) {
+    /* Hero section */
+    .top-banner {
+        height: auto;
+        min-height: 60vh;
+        padding: 60px 0;
+        background-position: center;
+    }
+
+    .text-box {
+        width: 75%;
+        margin: 0 auto;
+        padding-left: 0;
+    }
+
+    .text-box h1 {
+        font-size: 55px;
+        line-height: 1.1;
+    }
+
+    /* Top categories */
+    .container-fluid {
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .container-fluid .row {
+        padding: 0 30px !important;
+    }
+
+    .circle {
+        width: 110px;
+        height: 110px;
+    }
+
+    .circle img {
+        width: 102px;
+        height: 102px;
+    }
+
+    /* Product filters */
+    .d-flex.justify-content-around {
+        width: 60% !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+    /* Hero section */
+    .top-banner {
+        height: auto;
+        min-height: 0;
+        padding: 40px 15px 50px;
+        background-size: cover;
+        background-position: right center;
+        position: relative;
+    }
+
+    .top-banner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(255, 249, 180, 0.658);
+    }
+
+    .text-box {
+        position: relative;
+        z-index: 1;
+        width: 92%;
+        margin: 0 auto;
+    }
+
+    .text-box > p:first-child {
+        font-size: 11px !important;
+        width: fit-content !important;
+        padding: 6px 14px;
+    }
+
+    .text-box h1 {
+        font-size: 38px;
+        line-height: 1.12;
+        margin-bottom: 14px;
+    }
+
+    .text-box p {
+        font-size: 14px !important;
+        line-height: 1.6;
+    }
+
+    .text-box a {
+        font-size: 14px;
+        padding: 10px 24px !important;
+    }
+
+    /* Top categories */
+    .container-fluid {
+        height: auto;
+        padding-bottom: 25px;
+    }
+
+    .container-fluid h2 {
+        font-size: 24px;
+        padding-top: 25px !important;
+        padding-bottom: 20px !important;
+    }
+
+    .container-fluid .row {
+        padding: 0 12px !important;
+        row-gap: 20px;
+    }
+
+    .circle {
+        width: 110px;
+        height: 110px;
+    }
+
+    .circle img {
+        width: 102px;
+        height: 102px;
+    }
+
+    .container-fluid p {
+        font-size: 13px;
+    }
+
+    /* Product filters */
+    .d-flex.justify-content-around {
+        width: 95% !important;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* Bottom kitchen sink cards spacing */
+    .container.mx-auto .row {
+        row-gap: 24px;
+    }
+
+    .list-group-item h1 {
+        font-size: 28px !important;
+        padding-left: 0 !important;
+    }
+
+    .list-group-item h5 {
+        font-size: 15px;
+        padding-left: 10px !important;
+    }
+
+    .list-group-item p {
+        font-size: 12px;
+        padding-left: 10px !important;
+    }
+}
+
+/* EXTRA SMALL MOBILE */
+@media (max-width: 400px) {
+    .text-box {
+        width: 95%;
+    }
+
+    .text-box h1 {
+        font-size: 32px;
+    }
+
+    .circle {
+        width: 96px;
+        height: 96px;
+    }
+
+    .circle img {
+        width: 88px;
+        height: 88px;
+    }
+
+    .container-fluid h2 {
+        font-size: 20px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">
+        <div class="text-box pt-8">
+            <p class="text-center py-1" style="background-color: rgb(255, 255, 255); width: 280px; color: rgb(87, 64, 54);
+            text-transform: uppercase; border-radius: 50px; font-weight: 700; border: 1px solid rgb(87, 64, 54);"> Your Daily Dose of Cuteness ♡</p>
+            <h1>Welcome to <br>Purin's world </h1>
+            <p style="font-size: 18px; font-weight: 600;">
+                Explore our lovely collection of Pompompurin-inspired accessories and adorable everyday essentials. Find something you adore and make your everyday moments a little more special with Purin.
+            </p>
+            <a class="py-3 px-5" href="">View Products  ⟢</a>
+        </div>
+    </div>
+
+    <div class="container-fluid" style="background-color: rgba(255, 249, 165, 0.697)">
+        <h2 class="pt-8 pb-6">Top Categories <img src="Image/purin tc.png" alt="" width="40px"></h2>
+        <div class="row" style="padding: 0px 130px;">
+            <div class="lg:col-2 md:col-4 col-6">
+                <div class="circle">
+                    <img src="Image/top purin (2).jpg" alt="fruit">
+                </div>
+                <p class="text-center fw-bold pt-2">Plushies</p>
+                </div>
+
+            <div class="lg:col-2 md:col-4 col-6">
+                <div class="circle">
+                    <img src="Image/top purin.jpg" alt="">
+                </div>
+                <p class="text-center fw-bold pt-2">Hair Accessories</p>
+            </div>
+
+            <div class="lg:col-2 md:col-4 col-6">
+                <div class="circle">
+                    <img src="Image/top purin (3).jpg" alt="">
+                </div>
+                <p class="text-center fw-bold pt-2">Bags</p>
+            </div>
+
+            <div class="lg:col-2 md:col-4 col-6">
+                <div class="circle">
+                    <img src="Image/top purin (4).jpg" alt="">
+                </div>
+                <p class="text-center fw-bold pt-2">Drinkwares</p>
+            </div>
+
+            <div class="lg:col-2 md:col-4 col-6">
+                <div class="circle">
+                    <img src="Image/top purin (5).jpg" alt="">
+                </div>
+                <p class="text-center fw-bold pt-2">Stationeries</p>
+            </div>
+
+            <div class="lg:col-2 md:col-4 col-6">
+                <div class="circle">
+                    <img src="Image/top purin (6).jpg" alt="">
+                </div>
+                <p class="text-center fw-bold pt-2">Room Decors</p>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="pt-7 pb-5">Pompompurin's Picks <img src="Image/purin.png" alt="" width="50px"></h2> 
+    <div class="d-flex justify-content-around m-auto" style="width: 20%;">
+        <a href="" style="text-decoration: underline; color: rgb(255, 208, 0);">All</a>
+        <a href="">Featured</a>
+        <a href="">New</a>
+        <a href="">On Sale</a>
+        <a href="">Deal</a>
+    </div>
+
+    <div class="container my-10">
+        <div class="row">
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <span class="position-absolute px-5 py-1 fw-bold">New</span>
+                <img src="Image/pompompurin (2).jpg" alt="" width="100%">
+                <h6 class="pt-4">Purin 3D Ceramic Mug</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">22,000 Ks</p>
+                    <p style="color: gray;"><del>25,300 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <span class="position-absolute px-5 py-1 fw-bold">New</span>
+                <img src="Image/pompompurin (3).jpg" alt="">
+                <h6 class="pt-4">Purin Fluffy Slippers</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">35,000 Ks</p>
+                    <p style="color: gray;"><del>37,000 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <span class="position-absolute px-5 py-1 fw-bold">New</span>
+                <img src="Image/pompompurin (4).jpg" alt="">
+                <h6 class="pt-4">Purin Mini Keychain</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">8,000 Ks</p>
+                    <p style="color: gray;"><del>9,500 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <span class="position-absolute px-5 py-1 fw-bold">New</span>
+                <img src="Image/pompompurin (5).jpg" alt="">
+                <h6 class="pt-4">Purin Plush Pencil Case</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">18,000 Ks</p>
+                    <p style="color: gray;"><del>19,500 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <img src="Image/pompompurin (6).jpg" alt="">
+                <h6 class="pt-4">Purin Earbud Case</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">21,000 Ks</p>
+                    <p style="color: gray;"><del>19,500 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <span class="position-absolute px-5 py-1 fw-bold">New</span>
+                <img src="Image/pompompurin (7).jpg" alt="">
+                <h6 class="pt-4">Purin Tote Bag</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">25,000 Ks</p>
+                    <p style="color: gray;"><del>23,500 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <img src="Image/pompompurin (8).jpg" alt="">
+                <h6 class="pt-4">Purin Fluffy Hat</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">22,000 Ks</p>
+                    <p style="color: gray;"><del>23,700 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:col-3 sm:col-6">
+            <div class="card position-relative border-0">
+                <img src="Image/pompompurin.jpg" alt="">
+                <h6 class="pt-4">Purin Night Light</h6>
+                <div class="d-flex">
+                    <p class="fw-bold pe-4">31,500 Ks</p>
+                    <p style="color: gray;"><del>32,750 Ks</del> </p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="container mx-auto">
+        <div class="row">
+            <div class="md:col-6 card rounded-3" style="border: 2px solid rgb(87, 64, 54); background-color: rgb(255, 245, 140);">
+                <img src="Image/kitchen sink 1.jpg" alt="" class="card-img" 
+                style="border-radius: 0px;">
+                <div class="card-body">
+                    <h3 style="text-transform: uppercase; color: rgb(87, 64, 54); font-weight: 800;">Why Shop With Us</h3>
+                    <p style="color: rgb(87, 64, 54); font-size: 16px;">Our shop brings adorable finds, unique designs and lovely treasures to make every visit special.</p>
+
+                    <ul class="list-group mt-2 mx-0 border-0 rounded-2">
+                        <li class="list-group-item d-flex align-items-center">
+                            <div class="col-2">
+                                <h1 class="ps-7" style="font-family: fantasy; font-size: 40px; color: rgb(87, 64, 54);">01</h1>
+                            </div>
+
+                            <div class="col-10 d-flex flex-column justify-content-center">
+                                <h5 class="ps-4 mb-1" style="font-weight: 700;">Wide Selection</h5>
+                                <p class="ps-4 mb-0" style="color: rgb(87, 64, 54);">
+                                    Explore a variety of products across different categories, with plenty of designs.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex align-items-center">
+                            <div class="col-2">
+                                <h1 class="ps-7" style="font-family: fantasy; font-size: 40px; color: rgb(87, 64, 54);">02</h1>
+                            </div>
+
+                            <div class="col-10 d-flex flex-column justify-content-center">
+                                <h5 class="ps-4 mb-1" style="font-weight: 700;">Budget-Friendly</h5>
+                                <p class="ps-4 mb-0" style="color: rgb(87, 64, 54);">
+                                    Shop for your favourite accessories at affordable and reasonable prices.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex align-items-center">
+                            <div class="col-2">
+                                <h1 class="ps-7" style="font-family: fantasy; font-size: 40px; color: rgb(87, 64, 54);">03</h1>
+                            </div>
+
+                            <div class="col-10 d-flex flex-column justify-content-center">
+                                <h5 class="ps-4 mb-1" style="font-weight: 700;">Trendy Picks</h5>
+                                <p class="ps-4 mb-0" style="color: rgb(87, 64, 54);">
+                                    Keep up with the latest trends through our wonderful accessory collections.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="md:col-6 card rounded-3" style="border: 2px solid rgb(87, 64, 54); background-color: rgb(255, 218, 247);">
+                <img src="Image/kitchen sink 2.jpg" alt="" class="card-img rounded-3" style="border-radius: 0px;">
+                <div class="card-body">
+                    <h3 style="text-transform: uppercase; color: rgb(87, 64, 54); font-weight: 800;">Meet our sanrio friends!</h3>
+                    <p style="color: rgb(87, 64, 54); font-size: 16px;">There's more to discover beyond Pompompurin. Get to know other Sanrio characters and find your next favourites.</p>
+
+                    <ul class="list-group mt-2 mx-0 border-0 rounded-2">
+                        <li class="list-group-item d-flex align-items-center">
+                            <div class="col-2">
+                                <h1 class="ps-7" style="font-family: fantasy; font-size: 40px; color: rgb(87, 64, 54);">01</h1>
+                            </div>
+
+                            <div class="col-10 d-flex flex-column justify-content-center">
+                                <h5 class="py-2 px-4 mb-1">Hello Kitty</h5>
+                                <p class="ps-4 mb-0" style="color: rgb(87, 64, 54);">
+                                    Meet the iconic white kitten known for her kind-hearted and signature red bow.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex align-items-center">
+                            <div class="col-2">
+                                <h1 class="ps-7" style="font-family: fantasy; font-size: 40px; color: rgb(87, 64, 54);">02</h1>
+                            </div>
+
+                            <div class="col-10 d-flex flex-column justify-content-center">
+                                <h5 class="ps-4 mb-1" style="font-weight: 700;">My Melody</h5>
+                                <p class="ps-4 mb-0" style="color: rgb(87, 64, 54);">
+                                    Get to know the sweet rabbit who loves kindness and wears her signature hood.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex align-items-center">
+                            <div class="col-2">
+                                <h1 class="ps-7" style="font-family: fantasy; font-size: 40px; color: rgb(87, 64, 54);">03</h1>
+                            </div>
+
+                            <div class="col-10 d-flex flex-column justify-content-center">
+                                <h5 class="ps-4 mb-1" style="font-weight: 700;">Cinnamoroll</h5>
+                                <p class="ps-4 mb-0" style="color: rgb(87, 64, 54);">
+                                    Say hello to the fluffy white puppy with long ears and a cheerful personality.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <br> <br>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
